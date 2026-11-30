@@ -1,0 +1,682 @@
+# PROJECT: HOSTEL COMPLAINT MANAGEMENT SYSTEM
+
+## ROLE
+Act as an expert Java Desktop Application Developer, UI/UX Designer, MySQL Database Developer and Software Engineer.
+
+I want you to develop a complete, professional and fully functional desktop application named:
+
+HOSTEL COMPLAINT MANAGEMENT SYSTEM
+
+This project is for my college academic submission. It must be developed using Java, Java Swing and MySQL.
+
+I have provided a project report named Hostel Complaint Management System. Use that report as the primary reference for the project's objectives, functionalities, complaint categories, database requirements and workflow.
+
+IMPORTANT: Upgrade the console-based system described in the report into a modern Java Swing graphical desktop application while maintaining all the original core functionalities.
+
+Do not create a website or web application. This must be a Java desktop application.
+
+==================================================
+1. TECHNOLOGY STACK
+==================================================
+
+Use the following technologies:
+
+- Programming Language: Java
+- Frontend: Java Swing
+- Backend: Core Java
+- Database: MySQL
+- Database Connectivity: JDBC
+- JDBC Driver: MySQL Connector/J
+- JDK: Java 17 or above
+- IDE: Visual Studio Code
+- Database Management: MySQL Workbench
+- Build Tool: Maven
+
+Use Object-Oriented Programming principles.
+
+==================================================
+2. PROJECT DESIGN AND UI REQUIREMENTS
+==================================================
+
+Create a modern, attractive and professional desktop application.
+
+The application should look like a real-world hostel management software.
+
+DESIGN THEME:
+
+- Primary colour: Dark Navy Blue
+- Secondary colour: Royal Blue
+- Background: White and Light Grey
+- Accent colour: Light Blue
+- Text: Dark Grey and White
+
+UI DESIGN REQUIREMENTS:
+
+1. Modern and professional interface.
+2. Sidebar navigation.
+3. Attractive dashboard cards.
+4. Rounded buttons.
+5. Modern login screen.
+6. Professional JTable design.
+7. Proper spacing and alignment.
+8. Consistent fonts and colours.
+9. Attractive icons wherever appropriate.
+10. Proper error and success notifications.
+11. Responsive window layouts.
+12. Clean and user-friendly navigation.
+
+Use Java Swing components such as JFrame, JPanel, JButton, JLabel, JTextField, JPasswordField, JComboBox, JTable, JScrollPane, CardLayout and JDialog.
+
+Avoid outdated-looking interfaces.
+
+Use reusable UI components and a consistent design throughout the application.
+
+==================================================
+3. LOGIN AND AUTHENTICATION MODULE
+==================================================
+
+Create a professional login page.
+
+LOGIN FIELDS:
+
+- Username
+- Password
+
+BUTTONS:
+
+- Login
+- Clear
+- Show/Hide Password
+
+Implement two user roles:
+
+1. STUDENT
+2. WARDEN / ADMIN
+
+LOGIN FUNCTIONALITY:
+
+- Validate username and password.
+- Authenticate users using MySQL.
+- Identify the user's role.
+- Redirect students to the Student Dashboard.
+- Redirect wardens to the Admin Dashboard.
+- Display appropriate error messages for incorrect credentials.
+- Prevent unauthorized access to administrator features.
+- Implement logout functionality.
+
+Use secure password hashing such as BCrypt. Never store plain-text passwords.
+
+==================================================
+4. STUDENT DASHBOARD
+==================================================
+
+After successful student login, display a modern student dashboard.
+
+DASHBOARD CARDS:
+
+1. Total Complaints
+2. Open Complaints
+3. In Progress
+4. Resolved Complaints
+
+SIDEBAR MENU:
+
+1. Dashboard
+2. Raise Complaint
+3. My Complaints
+4. Track Complaint
+5. My Profile
+6. Logout
+
+DASHBOARD REQUIREMENTS:
+
+- Display a welcome message with the student's name.
+- Display complaint statistics.
+- Display recently submitted complaints.
+- Display complaint status.
+- Show the current date.
+- Provide easy navigation.
+
+All statistics must be retrieved from MySQL.
+
+==================================================
+5. RAISE COMPLAINT MODULE
+==================================================
+
+Create an attractive complaint registration form.
+
+FORM FIELDS:
+
+1. Student ID
+2. Student Name
+3. Hostel Block
+4. Room Number
+5. Complaint Category
+6. Complaint Description
+7. Submission Date
+
+COMPLAINT CATEGORIES:
+
+- Room Maintenance
+- Water Supply
+- Electricity
+- Cleanliness
+- Food
+- Wi-Fi
+- Noise
+- Other
+
+FUNCTIONALITIES:
+
+- Use dropdown selection for complaint category.
+- Validate all required fields.
+- Prevent empty submissions.
+- Validate input properly.
+- Save complaint information in MySQL.
+- Automatically generate a unique complaint ID.
+- Automatically record the submission date and time.
+- Set default complaint status as OPEN.
+- Display a success message.
+- Display the generated complaint ID after successful submission.
+- Provide a clear/reset button.
+
+Students should not be allowed to submit complaints using another student's identity.
+
+==================================================
+6. MY COMPLAINTS MODULE
+==================================================
+
+Create a page where students can view all their previously submitted complaints.
+
+Display records using JTable.
+
+TABLE COLUMNS:
+
+- Complaint ID
+- Submission Date
+- Category
+- Description
+- Hostel Block
+- Room Number
+- Status
+- Resolution Note
+
+FUNCTIONALITIES:
+
+- View all complaints submitted by the logged-in student.
+- Search complaints by ID.
+- Filter complaints by status.
+- Refresh table.
+- View complete complaint details.
+- Sort table columns.
+
+IMPORTANT:
+
+Students must only be able to access their own complaints.
+
+==================================================
+7. TRACK COMPLAINT MODULE
+==================================================
+
+Create a separate complaint tracking interface.
+
+Allow students to enter their Complaint ID.
+
+After clicking the Track button, display:
+
+- Complaint ID
+- Student Name
+- Submission Date
+- Category
+- Complaint Description
+- Current Status
+- Resolution Note
+
+COMPLAINT STATUSES:
+
+1. OPEN
+2. IN_PROGRESS
+3. RESOLVED
+4. REJECTED
+
+Use attractive status indicators with different colours.
+
+Show a proper message if the complaint ID does not exist.
+
+Students must only be able to track complaints belonging to their account.
+
+==================================================
+8. ADMIN / WARDEN DASHBOARD
+==================================================
+
+Create a separate professional administrator dashboard.
+
+The administrator must have complete access to complaint management functions.
+
+DASHBOARD CARDS:
+
+1. Total Complaints
+2. Open Complaints
+3. In Progress
+4. Resolved Complaints
+5. Rejected Complaints
+
+SIDEBAR MENU:
+
+1. Dashboard
+2. View All Complaints
+3. Manage Complaints
+4. Update Complaint Status
+5. Search Complaint
+6. Student Records
+7. Logout
+
+DASHBOARD FEATURES:
+
+- Display total complaint statistics.
+- Display recently submitted complaints.
+- Show pending complaints.
+- Show resolved complaints.
+- Show complaint category statistics.
+- Display the latest complaint records.
+
+Retrieve all dashboard information dynamically from MySQL.
+
+==================================================
+9. VIEW ALL COMPLAINTS MODULE
+==================================================
+
+Create an administrator page to display all complaints registered by students.
+
+Use JTable with a professional design.
+
+TABLE COLUMNS:
+
+- Complaint ID
+- Student ID
+- Student Name
+- Hostel Block
+- Room Number
+- Category
+- Description
+- Complaint Date
+- Status
+- Resolution Note
+
+FUNCTIONALITIES:
+
+- Display all complaints.
+- Search by Complaint ID.
+- Search by Student ID.
+- Filter by complaint category.
+- Filter by complaint status.
+- Refresh records.
+- View complete complaint details.
+- Sort table columns.
+
+All information must come from MySQL.
+
+==================================================
+10. MANAGE COMPLAINTS MODULE
+==================================================
+
+Allow the warden to manage complaints.
+
+FUNCTIONALITIES:
+
+1. Select a complaint from the table.
+2. View complete complaint details.
+3. Update complaint status.
+4. Add resolution notes.
+5. Save changes to MySQL.
+6. Refresh the complaint table.
+
+STATUS OPTIONS:
+
+- OPEN
+- IN_PROGRESS
+- RESOLVED
+- REJECTED
+
+Only the warden/admin can update complaint statuses.
+
+After updating, display a confirmation message.
+
+The updated status must immediately appear when the student tracks the complaint.
+
+==================================================
+11. STUDENT RECORDS MODULE
+==================================================
+
+Create an administrator page to view registered student accounts.
+
+Display:
+
+- Student ID
+- Student Name
+- Username
+- Hostel Block
+- Room Number
+
+Allow the administrator to search student records.
+
+Do not expose student passwords.
+
+==================================================
+12. MYSQL DATABASE DESIGN
+==================================================
+
+Create a MySQL database named:
+
+hostel_complaint_db
+
+Create the following tables:
+
+TABLE 1: users
+
+Columns:
+
+- user_id INT PRIMARY KEY AUTO_INCREMENT
+- username VARCHAR(50) UNIQUE NOT NULL
+- password VARCHAR(255) NOT NULL
+- role ENUM('STUDENT','ADMIN') NOT NULL
+- student_id VARCHAR(30) UNIQUE
+- student_name VARCHAR(100)
+- hostel_block VARCHAR(30)
+- room_number VARCHAR(20)
+
+TABLE 2: complaints
+
+Columns:
+
+- complaint_id INT PRIMARY KEY AUTO_INCREMENT
+- complaint_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+- student_id VARCHAR(30) NOT NULL
+- student_name VARCHAR(100) NOT NULL
+- hostel_block VARCHAR(30) NOT NULL
+- room_number VARCHAR(20) NOT NULL
+- category VARCHAR(50) NOT NULL
+- description TEXT NOT NULL
+- status ENUM('OPEN','IN_PROGRESS','RESOLVED','REJECTED') DEFAULT 'OPEN'
+- resolution_note TEXT
+
+DATABASE REQUIREMENTS:
+
+- Use primary keys.
+- Use appropriate indexes.
+- Use foreign keys wherever appropriate.
+- Maintain data consistency.
+- Use proper SQL constraints.
+- Avoid duplicate user accounts.
+- Store all complaint records permanently.
+
+Create sample accounts for testing.
+
+Create a complete SQL script named:
+
+hostel_complaint_db.sql
+
+The SQL file must create the database, tables and sample login accounts.
+
+==================================================
+13. JDBC DATABASE CONNECTIVITY
+==================================================
+
+Create a separate DBConnection.java class.
+
+Requirements:
+
+- Connect Java application to MySQL.
+- Use JDBC.
+- Use DriverManager.
+- Use Connection.
+- Use PreparedStatement.
+- Use ResultSet.
+- Handle SQLException.
+- Prevent SQL injection.
+- Close database resources properly.
+- Keep database credentials configurable.
+
+Database URL:
+
+jdbc:mysql://localhost:3306/hostel_complaint_db
+
+Create reusable DAO classes for database operations.
+
+==================================================
+14. PROJECT ARCHITECTURE
+==================================================
+
+Organize the complete project using the following structure:
+
+HostelComplaintManagementSystem/
+
+    src/
+        main/
+            java/
+                Main.java
+
+                database/
+                    DBConnection.java
+
+                model/
+                    User.java
+                    Complaint.java
+
+                dao/
+                    UserDAO.java
+                    ComplaintDAO.java
+
+                ui/
+                    LoginFrame.java
+                    StudentDashboard.java
+                    WardenDashboard.java
+                    RaiseComplaintPanel.java
+                    MyComplaintsPanel.java
+                    TrackComplaintPanel.java
+                    AllComplaintsPanel.java
+                    ManageComplaintPanel.java
+                    StudentRecordsPanel.java
+
+                utils/
+                    ValidationUtil.java
+                    PasswordUtil.java
+
+            resources/
+
+    database/
+        hostel_complaint_db.sql
+
+    README.md
+
+    pom.xml
+
+Follow proper package organization and coding standards.
+
+==================================================
+15. SECURITY REQUIREMENTS
+==================================================
+
+Implement the following:
+
+1. Role-based authentication.
+2. Secure password hashing.
+3. PreparedStatement for SQL operations.
+4. Input validation.
+5. Prevent SQL injection.
+6. Prevent unauthorized administrator access.
+7. Students can access only their own complaint records.
+8. Administrators can manage all complaints.
+9. Do not expose passwords.
+10. Handle database errors safely.
+
+==================================================
+16. ADDITIONAL FUNCTIONAL REQUIREMENTS
+==================================================
+
+- Every button must work.
+- Every form must be functional.
+- All pages must connect to MySQL.
+- No dummy records should be used as actual application data.
+- Tables must display real database records.
+- Dashboard statistics must update dynamically.
+- All complaint operations must work.
+- Implement proper exception handling.
+- Provide user-friendly error messages.
+- Maintain a consistent UI.
+- Use Swing Event Dispatch Thread properly.
+- Use SwingWorker for long-running database operations.
+- Avoid freezing the application during database operations.
+
+==================================================
+17. TESTING REQUIREMENTS
+==================================================
+
+After development, test the complete application.
+
+TEST CASES:
+
+1. Student login with valid credentials.
+2. Warden login with valid credentials.
+3. Login with invalid credentials.
+4. Student raises a complaint.
+5. Complaint is saved successfully in MySQL.
+6. Generated complaint ID is displayed.
+7. Student views their complaints.
+8. Student searches for a complaint.
+9. Student tracks complaint status.
+10. Warden views all complaints.
+11. Warden searches complaints.
+12. Warden updates complaint status.
+13. Warden adds a resolution note.
+14. Student sees the updated status.
+15. Dashboard statistics update correctly.
+16. Unauthorized access is prevented.
+17. Logout works correctly.
+
+Fix all compilation errors, database errors, UI errors and runtime exceptions.
+
+Do not leave incomplete modules or non-functional buttons.
+
+==================================================
+18. README AND DOCUMENTATION
+==================================================
+
+Create a detailed README.md file containing:
+
+1. Project Introduction.
+2. Project Objectives.
+3. Technologies Used.
+4. Software Requirements.
+5. Hardware Requirements.
+6. Project Folder Structure.
+7. Database Creation Instructions.
+8. MySQL Configuration.
+9. JDBC Configuration.
+10. How to Run the Project in VS Code.
+11. Sample Login Credentials.
+12. Application Features.
+13. Testing Instructions.
+
+Also provide the complete SQL script.
+
+==================================================
+19. FINAL DEVELOPMENT INSTRUCTIONS
+==================================================
+
+Follow these development steps in order:
+
+STEP 1:
+Analyze the project requirements and create the project structure.
+
+STEP 2:
+Create the MySQL database and SQL script.
+
+STEP 3:
+Configure Maven and MySQL Connector/J.
+
+STEP 4:
+Implement JDBC database connectivity.
+
+STEP 5:
+Implement the login and authentication system.
+
+STEP 6:
+Develop the complete Student Dashboard.
+
+STEP 7:
+Develop the Raise Complaint module.
+
+STEP 8:
+Develop the My Complaints module.
+
+STEP 9:
+Develop the Track Complaint module.
+
+STEP 10:
+Develop the Warden Dashboard.
+
+STEP 11:
+Develop the View All Complaints module.
+
+STEP 12:
+Develop the Manage Complaints module.
+
+STEP 13:
+Develop the Student Records module.
+
+STEP 14:
+Connect all frontend components to MySQL.
+
+STEP 15:
+Test every module and fix all errors.
+
+STEP 16:
+Create the README and installation instructions.
+
+STEP 17:
+Run the complete application successfully.
+
+==================================================
+20. FINAL EXPECTED OUTPUT
+==================================================
+
+I expect a COMPLETE, PROFESSIONAL AND FULLY FUNCTIONAL JAVA SWING DESKTOP APPLICATION.
+
+The final application must contain:
+
+- Professional login screen.
+- Student dashboard.
+- Warden dashboard.
+- Complaint registration.
+- Complaint viewing.
+- Complaint tracking.
+- Complaint status management.
+- Student records.
+- MySQL database integration.
+- Secure authentication.
+- Search and filtering.
+- Dynamic dashboard statistics.
+
+IMPORTANT INSTRUCTIONS:
+
+1. Do not create only a UI prototype.
+2. Do not create a console-based application.
+3. Do not create a website.
+4. Do not skip any module.
+5. Do not use dummy data instead of actual database operations.
+6. Do not leave buttons without functionality.
+7. Do not stop after creating the login screen.
+8. Create all required Java source files.
+9. Ensure MySQL connectivity works.
+10. Compile and test the complete project.
+11. Fix errors before considering the project complete.
+12. Keep the Java code simple and understandable so that college students can explain it during project evaluation.
+
+If any feature requires additional clarification, use sensible academic-project defaults and continue development.
+
+MOST IMPORTANT:
+
+Develop the entire project from beginning to end. Prioritize functionality, database integration, professional UI design, code quality and successful execution.
+
+The final result must be ready for a college project demonstration and academic submission.
